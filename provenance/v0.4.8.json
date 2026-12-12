@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "private_source_repository": "sher-ing/sher",
+  "private_source_commit": "6fc22b9d5d2d1454953f3e13fe8084d85fd31136",
+  "private_source_tag": "v0.4.8",
+  "public_distribution_tag": "v0.4.8",
+  "version": "0.4.8",
+  "channel": "stable",
+  "sealed_bundle_sha256": "d3f829073f40dc0b0e4f860c1a0206eb8b89e9f302c13aa538ee7a485145fb5c"
+}
